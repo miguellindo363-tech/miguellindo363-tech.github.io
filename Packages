@@ -30,5 +30,5 @@ Package: dev.preloading.tubereplacer
 Name: TubeReplacer+
 Section: Tweaks
 Depends: firmware (<10.0)
-Description: This is a sample old package. Firmware should be lower than 7.0
-Depiction: https://username.github.io/repo/depictions/?p=[idhere]
+Description: TubeReplacer Beta para versões mais atuais do youtube
+Depiction: https://miguellindo363-tech.github.io/repo/depictions/?p=dev.preloading.tubereplacer
