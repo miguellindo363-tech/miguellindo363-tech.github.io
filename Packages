@@ -26,3 +26,9 @@ Name: Old Package
 Author: Reposi3 <reposithree@gmail.com>
 Depiction: https://supermamon.github.io/Reposi3/depictions/?p=com.supermamon.oldpackage
 
+Package: dev.preloading.tubereplacer
+Name: TubeReplacer+
+Section: Tweaks
+Depends: firmware (<10.0)
+Description: This is a sample old package. Firmware should be lower than 7.0
+Depiction: https://username.github.io/repo/depictions/?p=[idhere]
