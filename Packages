@@ -1,3 +1,19 @@
+Package: com.mqii.virtualram
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: MQII
+Depends: firmware (>= 6.0)
+Filename: ./debs/com.mqii.virtualram_0.1.0_iphoneos-arm.deb
+Size: 1036
+MD5sum: 1fdc068f62ec256977d40334df6972d3
+SHA1: 23a0c2dc1a1b3dad0fa05e63286decf3238cdb66
+SHA256: 934608524c381c3ace491d343944cd6c8a454a971a9e0976ba57f7bb9189f6a2
+Section: System
+Priority: optional
+Description: Virtual memory management experiment for legacy iOS devices.
+Author: MQII
+Name: MQII VirtualRAM
+
 Package: com.supermamon.newpackage
 Version: 2.0.0-1
 Architecture: iphoneos-arm
