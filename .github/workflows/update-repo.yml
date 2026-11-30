@@ -1,0 +1,30 @@
+name: Atualizar Repo Cydia
+on:
+  push:
+    paths:
+      - 'debs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Gerar Packages e Packages.bz2
+        run: |
+          rm -f Packages Packages.bz2
+          dpkg-scanpackages -m ./debs > Packages
+          bzip2 -fks Packages
+
+      - name: Salvar no GitHub
+        run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add Packages Packages.bz2
+          git diff --quiet && git diff --staged --quiet || git commit -m "Atualiza Packages"
+          git push
